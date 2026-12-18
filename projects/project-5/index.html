@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital transformation of production-critical MRP ordering | Tinashe Chingwaru</title>
+<meta name="description" content="Owned the end-to-end replacement of a single-user, single-point-of-failure spreadsheet that every PCB assembly component order depended on, with two multi-user applications integrated with the company&#x27;s ERP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2a37;--muted:#4f5b69;--soft:#737d89;--line:#e3e5e8;--accent:#3d6a9e;--accent-soft:#eaf0f6;--dark:#24364d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+svg.i{width:16px;height:16px;flex:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.mono{width:36px;height:36px;border-radius:8px;background:var(--dark);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+nav{display:flex;gap:28px;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;font-weight:500;font-size:15px;border:1px solid var(--line);background:#fff;transition:.15s}
+.btn:hover{border-color:var(--ink)}
+.btn.dark{background:var(--dark);color:#fff;border-color:var(--dark)}
+.btn.dark:hover{background:#2f4561}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:96px 0 88px}.diag svg{display:block;width:100%;height:auto}.diag .cap{margin:14px auto 0;text-align:center;max-width:none}
+.loc{display:flex;gap:8px;color:var(--muted);font-size:15px;margin-bottom:18px}
+h1{font-size:clamp(38px,5.4vw,58px);line-height:1.06;letter-spacing:-.025em;font-weight:600;margin-bottom:24px}
+.lead{font-size:19px;color:var(--muted);margin-bottom:30px;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.avail{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted);margin-bottom:36px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.stack{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;color:var(--muted);font-size:15px}
+.stack li{display:flex;align-items:center;gap:7px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;border:1px solid var(--line);background:#fff;border-radius:4px;padding:1px 5px;color:var(--ink)}
+.visual{position:relative}
+.board{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 60px -30px rgba(31,42,55,.35);padding:14px}
+.board svg{display:block;width:100%;height:auto;border-radius:8px}
+.term{position:absolute;left:-40px;bottom:-34px;width:62%;background:#1c2735;color:#cfd8e3;border-radius:10px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:1.7;box-shadow:0 24px 50px -20px rgba(0,0,0,.45)}
+.term b{color:#8fd0a8;font-weight:500}
+.cap{margin-top:46px;margin-left:auto;max-width:240px;color:var(--soft);font-size:14px;text-align:right}
+/* sections */
+section{padding:88px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin-bottom:14px;max-width:22em}
+.sub{color:var(--muted);font-size:17px;max-width:42em;margin-bottom:44px}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+/* featured */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(31,42,55,.35)}
+.num{width:30px;height:30px;border-radius:50%;background:var(--dark);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;margin-bottom:18px}
+.tag{font-size:13px;color:var(--accent);font-weight:500;margin-bottom:4px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.card ul{list-style:none;margin-top:auto;display:grid;gap:8px;font-size:14.5px}
+.card ul li{display:flex;gap:9px}
+.card ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:9px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font-size:12.5px;background:var(--accent-soft);color:var(--accent);padding:3px 9px;border-radius:99px}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin-top:28px}
+.flow li{display:flex;gap:12px;font-size:14.5px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.flow .num{margin:0;width:26px;height:26px;font-size:12px;flex:none}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.stat .big{font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1;margin-bottom:12px}
+.stat p{font-size:15px;color:var(--muted)}
+/* more */
+.more{list-style:none;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:56px 1fr;gap:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.ico{width:56px;height:56px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.ico svg{width:26px;height:26px}
+.meta{font-size:13.5px;color:var(--soft);margin:2px 0 8px}
+.row p{color:var(--muted);font-size:15px}
+/* timeline */
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 34px 30px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl .when{font-size:14px;color:var(--soft);margin-bottom:2px}
+.tl p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:44em}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.certs{list-style:none;display:grid;gap:12px}
+.certs li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
+.certs small{display:block;color:var(--soft);font-size:13.5px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.sk h3{font-size:16px;margin-bottom:14px}
+.sk ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
+.sk li{font-size:13.5px;border:1px solid var(--line);border-radius:7px;padding:4px 9px;background:var(--bg)}
+/* contact */
+.contact{background:var(--dark);color:#fff;border-radius:20px;padding:56px;margin:0 0 40px}
+.contact h2{color:#fff}
+.contact .sub{color:#c3ccd6;margin-bottom:28px}
+.contact .btn{background:transparent;color:#fff;border-color:#45597a}
+.contact .btn:hover{border-color:#fff}
+.contact .btn.light{background:#fff;color:var(--ink);border-color:#fff}
+footer{padding:0 0 48px;color:var(--soft);font-size:14px}
+.cs{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:500;font-size:15px;color:var(--accent)}.cs:hover{text-decoration:underline}
+.certs li{padding:0}.cert{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border-radius:12px}.cert:hover{background:var(--accent-soft)}.vf{flex:none;font-size:13.5px;font-weight:500;color:var(--accent);border:1px solid var(--line);border-radius:7px;padding:4px 10px;background:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+ nav{display:none}
+ .hero,.two{grid-template-columns:1fr;gap:56px}
+ .hero{padding-top:56px}
+ .term{left:0}
+ .feat,.skills,.stats,.flow{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+ .feat,.skills,.stats,.flow{grid-template-columns:1fr}
+ header .btn span{display:none}
+ .contact{padding:32px 24px}
+ .term{position:relative;width:100%;margin-top:14px;bottom:0}
+ .cap{text-align:left;margin:16px 0 0}
+}
+
+.back{display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:15px;margin:56px 0 36px}
+.back:hover{color:var(--ink)}
+.ph{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.ph .ico{width:60px;height:60px}
+.ph p{color:var(--soft);font-size:15px}
+.ph h1{font-size:clamp(32px,4.6vw,48px);margin:0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:32px 0 22px}
+.facts div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.facts dt{font-size:14px;color:var(--soft)}.facts dd{font-weight:500;font-size:15px}
+.body{max-width:760px;padding:24px 0 72px}
+.body h2{font-size:24px;margin:48px 0 14px}
+.body p{color:var(--muted);font-size:17px}
+.body ul{list-style:none;display:grid;gap:12px}
+.body li{display:flex;gap:12px;color:var(--muted);font-size:16.5px}
+.body li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:10px;flex:none}
+.note{background:var(--accent-soft);border-radius:12px;padding:16px 18px;color:var(--ink);font-size:15px;margin-top:36px}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:64px}
+.next a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.next a:hover{border-color:var(--ink)}
+.next small{display:block;color:var(--soft);font-size:14px}
+.next strong{font-size:18px;font-weight:600}
+@media(max-width:700px){.facts,.next{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ <symbol id="chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+ <symbol id="net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-5h14v5"/></symbol>
+ <symbol id="db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4" stroke-linecap="round"/></symbol>
+</svg>
+<header>
+ <div class="wrap">
+  <a class="brand" href="../../"><span class="mono">TC</span>Tinashe Chingwaru</a>
+  <nav aria-label="Sections">
+   <a href="../../#projects">Projects</a><a href="../../#work">Work</a><a href="../../#background">Background</a><a href="../../#skills">Skills</a><a href="../../#contact">Contact</a>
+  </nav>
+  <a class="btn dark" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg><span>LinkedIn</span></a>
+ </div>
+</header>
+<main id="main" class="wrap">
+ <a class="back" href="../../#projects"><svg class="i" style="transform:rotate(180deg)"><use href="#arrow"/></svg>All projects</a>
+ <div class="ph"><span class="ico"><svg><use href="#db"/></svg></span><div><p>Project management · ERP integration</p><h1>Digital transformation of production-critical MRP ordering</h1></div></div>
+ <p class="lead">Owned the end-to-end replacement of a single-user, single-point-of-failure spreadsheet that every PCB assembly component order depended on, with two multi-user applications integrated with the company&#x27;s ERP.</p>
+ <dl class="facts">
+  <div><dt>For</dt><dd>Employer, access control and security</dd></div>
+  <div><dt>My role</dt><dd>Project owner and lead developer</dd></div>
+  <div><dt>Area</dt><dd>Manufacturing operations</dd></div>
+ </dl>
+ <div class="tags"><span>Dolibarr ERP</span><span>ERP integration</span><span>Risk management</span><span>C# / .NET</span><span>MySQL</span><span>SQL</span><span>VBA</span><span>Git</span></div>
+ <div class="body">
+  <h2>The challenge</h2><p>All PCBA component procurement ran through one spreadsheet that only one person could operate: a key-person dependency and a single point of failure for production.</p>
+  <h2>What I built</h2><ul><li>Two multi-user applications integrated with the ERP, replacing the legacy spreadsheet</li><li>Re-engineered the material requirements planning (MRP) calculation</li></ul>
+  <h2>Approach &amp; engineering</h2><ul><li>Parallel-run acceptance criteria: no live order touched the new system until its output matched the legacy spreadsheet</li><li>Phased, staged rollout with a risk register and cutover planning</li><li>Requirements elicitation and stakeholder management across procurement and production</li></ul>
+  <h2>Impact</h2><ul><li>Legacy spreadsheet decommissioned, removing the single point of failure and key-person dependency</li><li>About 70% faster BOM capture (about 7 minutes to 2), by the procurement manager&#x27;s estimate</li></ul>
+  <p class="note">This is employer work, so the source code and design files aren't public. I'm happy to talk through it in more detail.</p>
+ </div>
+ <nav class="next" aria-label="More">
+  <a href="../project-1/"><span><small>Next project</small><strong>Networked door controller firmware</strong></span><svg class="i"><use href="#arrow"/></svg></a>
+  <a href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><span><small>Hiring for work like this?</small><strong>Message me on LinkedIn</strong></span><svg class="i"><use href="#in"/></svg></a>
+ </nav>
+</main>
+<footer><div class="wrap">© <span id="y"></span> Tinashe Chingwaru · Cape Town</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

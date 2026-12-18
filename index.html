@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tinashe Chingwaru | Embedded Systems &amp; Electronic Engineer: Firmware, PCB Design, C#/.NET</title>
+<meta name="description" content="Embedded systems and electronic engineer in Cape Town. Full product lifecycle: PCB design (Altium), embedded C firmware on STM32/ARM Cortex-M with FreeRTOS, TCP/IP and CAN networking, C#/.NET software, design for test and production QA.">
+<meta name="keywords" content="Embedded Systems Engineer, Firmware Engineer, Electronic Engineer, Embedded C, STM32, ARM Cortex-M, RTOS, FreeRTOS, LwIP, TCP/IP, CAN bus, DeviceNet, UART, SPI, I2C, I2S, RS-485, Wiegand, BLE, Ethernet, IoT, Embedded Security, IoT Security, Cybersecurity, SIEM, Incident Response, NIST CSF, OTA firmware update, Bootloader, PCB Design, Altium Designer, Schematic Capture, C#, .NET, Root Cause Analysis, Design for Test, LTspice, SPICE Simulation, Analog Design, Power Electronics, EMC, EMI, Signal Integrity, DFM, IPC-A-610, KiCad, OrCAD, Python, C++, Embedded Linux, Yocto, Buildroot, CI/CD, Low-Power Design, ESP32, nRF52, PIC, Modbus, IEC 61508, Functional Safety, ISO 9001, 8D, Agile, Scrum, Production Test, ECSA, Cape Town">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1f2a37;--muted:#4f5b69;--soft:#737d89;--line:#e3e5e8;--accent:#3d6a9e;--accent-soft:#eaf0f6;--dark:#24364d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+svg.i{width:16px;height:16px;flex:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,247,245,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.mono{width:36px;height:36px;border-radius:8px;background:var(--dark);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+nav{display:flex;gap:28px;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;font-weight:500;font-size:15px;border:1px solid var(--line);background:#fff;transition:.15s}
+.btn:hover{border-color:var(--ink)}
+.btn.dark{background:var(--dark);color:#fff;border-color:var(--dark)}
+.btn.dark:hover{background:#2f4561}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:96px 0 88px}.diag svg{display:block;width:100%;height:auto}.diag .cap{margin:14px auto 0;text-align:center;max-width:none}
+.loc{display:flex;gap:8px;color:var(--muted);font-size:15px;margin-bottom:18px}
+h1{font-size:clamp(38px,5.4vw,58px);line-height:1.06;letter-spacing:-.025em;font-weight:600;margin-bottom:24px}
+.lead{font-size:19px;color:var(--muted);margin-bottom:30px;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.avail{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted);margin-bottom:36px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.stack{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;color:var(--muted);font-size:15px}
+.stack li{display:flex;align-items:center;gap:7px}
+.chip{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;border:1px solid var(--line);background:#fff;border-radius:4px;padding:1px 5px;color:var(--ink)}
+.visual{position:relative}
+.board{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 60px -30px rgba(31,42,55,.35);padding:14px}
+.board svg{display:block;width:100%;height:auto;border-radius:8px}
+.term{position:absolute;left:-40px;bottom:-34px;width:62%;background:#1c2735;color:#cfd8e3;border-radius:10px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:1.7;box-shadow:0 24px 50px -20px rgba(0,0,0,.45)}
+.term b{color:#8fd0a8;font-weight:500}
+.cap{margin-top:46px;margin-left:auto;max-width:240px;color:var(--soft);font-size:14px;text-align:right}
+/* sections */
+section{padding:88px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin-bottom:14px;max-width:22em}
+.sub{color:var(--muted);font-size:17px;max-width:42em;margin-bottom:44px}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+/* featured */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(31,42,55,.35)}
+.num{width:30px;height:30px;border-radius:50%;background:var(--dark);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;margin-bottom:18px}
+.tag{font-size:13px;color:var(--accent);font-weight:500;margin-bottom:4px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.card ul{list-style:none;margin-top:auto;display:grid;gap:8px;font-size:14.5px}
+.card ul li{display:flex;gap:9px}
+.card ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:9px;flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.tags span{font-size:12.5px;background:var(--accent-soft);color:var(--accent);padding:3px 9px;border-radius:99px}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;margin-top:28px}
+.flow li{display:flex;gap:12px;font-size:14.5px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.flow .num{margin:0;width:26px;height:26px;font-size:12px;flex:none}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
+.stat .big{font-size:40px;font-weight:600;letter-spacing:-.03em;line-height:1;margin-bottom:12px}
+.stat p{font-size:15px;color:var(--muted)}
+/* more */
+.more{list-style:none;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:56px 1fr;gap:20px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.ico{width:56px;height:56px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.ico svg{width:26px;height:26px}
+.meta{font-size:13.5px;color:var(--soft);margin:2px 0 8px}
+.row p{color:var(--muted);font-size:15px}
+/* timeline */
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:8px}
+.tl li{position:relative;padding:0 0 34px 30px}
+.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl .when{font-size:14px;color:var(--soft);margin-bottom:2px}
+.tl p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:44em}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.certs{list-style:none;display:grid;gap:12px}
+.certs li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
+.certs small{display:block;color:var(--soft);font-size:13.5px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.sk h3{font-size:16px;margin-bottom:14px}
+.sk ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
+.sk li{font-size:13.5px;border:1px solid var(--line);border-radius:7px;padding:4px 9px;background:var(--bg)}
+/* contact */
+.contact{background:var(--dark);color:#fff;border-radius:20px;padding:56px;margin:0 0 40px}
+.contact h2{color:#fff}
+.contact .sub{color:#c3ccd6;margin-bottom:28px}
+.contact .btn{background:transparent;color:#fff;border-color:#45597a}
+.contact .btn:hover{border-color:#fff}
+.contact .btn.light{background:#fff;color:var(--ink);border-color:#fff}
+footer{padding:0 0 48px;color:var(--soft);font-size:14px}
+.cs{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-weight:500;font-size:15px;color:var(--accent)}.cs:hover{text-decoration:underline}
+.certs li{padding:0}.cert{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;border-radius:12px}.cert:hover{background:var(--accent-soft)}.vf{flex:none;font-size:13.5px;font-weight:500;color:var(--accent);border:1px solid var(--line);border-radius:7px;padding:4px 10px;background:#fff}
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+ nav{display:none}
+ .hero,.two{grid-template-columns:1fr;gap:56px}
+ .hero{padding-top:56px}
+ .term{left:0}
+ .feat,.skills,.stats,.flow{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+ .feat,.skills,.stats,.flow{grid-template-columns:1fr}
+ header .btn span{display:none}
+ .contact{padding:32px 24px}
+ .term{position:relative;width:100%;margin-top:14px;bottom:0}
+ .cap{text-align:left;margin:16px 0 0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ <symbol id="chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+ <symbol id="net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-5h14v5"/></symbol>
+ <symbol id="db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m9 12 2 2 4-4" stroke-linecap="round"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><span class="mono">TC</span>Tinashe Chingwaru</a>
+  <nav aria-label="Sections">
+   <a href="#projects">Projects</a><a href="#work">Work</a><a href="#background">Background</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn dark" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg><span>LinkedIn</span></a>
+ </div>
+</header>
+
+<main id="main">
+ <div class="wrap hero" id="top">
+  <div>
+   <p class="loc"><svg class="i" style="margin-top:4px"><use href="#pin"/></svg>Tinashe Chingwaru · Embedded Systems &amp; Electronic Engineer · Cape Town, South Africa</p>
+   <h1>Full-stack hardware engineer: from the PCB to the software that runs it.</h1>
+   <p class="lead">I own connected embedded products across the <strong>full product lifecycle</strong>: PCB design in Altium, <strong>real-time embedded C firmware</strong> on ARM Cortex-M with FreeRTOS, TCP/IP and CAN networking, C#/.NET client-server software, and <strong>design for test</strong> through to production QA sign-off. Mission-critical access control, intercom and security systems.</p>
+   <div class="ctas">
+    <a class="btn dark" href="#projects">See the projects <svg class="i"><use href="#arrow"/></svg></a>
+    <a class="btn" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
+    <a class="btn" href="#contact"><svg class="i"><use href="#mail"/></svg>Get in touch</a>
+   </div>
+   <p class="avail"><span class="dot"></span>BEng Electrical &amp; Electronic (UJ) · ECSA Candidate Engineer · on track for Pr Eng</p>
+   <ul class="stack" aria-label="Main stack">
+    <li><span class="chip">C</span>Embedded C / C++</li><li><span class="chip">Py</span>Python</li><li><span class="chip">M4</span>STM32 / ARM Cortex-M</li>
+    <li><span class="chip">RT</span>FreeRTOS</li>
+    <li><span class="chip">IP</span>TCP/IP · LwIP</li><li><span class="chip">CAN</span>CAN bus</li><li><span class="chip">I/O</span>UART · SPI · I2C</li>
+    <li><span class="chip">C#</span>C# / .NET</li>
+    <li><span class="chip">SQL</span>MySQL</li>
+    <li><span class="chip">AD</span>Altium · KiCad</li><li><span class="chip">SP</span>LTspice</li>
+    <li><span class="chip">WS</span>Wireshark</li>
+   </ul>
+  </div>
+  <figure class="visual diag">
+   <svg viewBox="0 -14 440 454" role="img" aria-label="General embedded system architecture: sensors and actuators connect over UART, SPI and I2C to a microcontroller running firmware and an RTOS, which connects over CAN, BLE and Ethernet to servers and applications, with power and test and debug alongside"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa5b1"/></marker></defs><g fill="none" stroke="#9aa5b1" stroke-width="1.6"><path d="M220 82 V114" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M220 214 V246" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M220 318 V350" marker-start="url(#ar)" marker-end="url(#ar)"/><path d="M104 164 H120" marker-end="url(#ar)"/><path d="M336 164 H320" marker-end="url(#ar)"/></g><circle r="4" fill="#3d6a9e"><animateMotion dur="1.8s" repeatCount="indefinite" path="M220 82 V114"/><animate attributeName="opacity" values="0;1;1;0" dur="1.8s" repeatCount="indefinite"/></circle><circle r="4" fill="#3d6a9e"><animateMotion dur="2.2s" repeatCount="indefinite" path="M220 214 V246"/><animate attributeName="opacity" values="0;1;1;0" dur="2.2s" repeatCount="indefinite"/></circle><circle r="4" fill="#3d6a9e"><animateMotion dur="2.6s" repeatCount="indefinite" path="M220 318 V350"/><animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/></circle><rect x="120" y="26" width="200" height="56" rx="12" fill="#ffffff" stroke="#d9dde2"/><text x="134" y="52.0" fill="#1f2a37" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Sensors &amp; actuators</text><text x="134" y="69.0" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">ADC · GPIO · PWM · Relays</text><text x="230" y="103" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">UART · SPI · I2C</text><rect x="120" y="114" width="200" height="100" rx="12" fill="#24364d" stroke="#24364d"/><text x="134" y="134" fill="#9fb4cc" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">FIRMWARE</text><text x="134" y="152" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Microcontroller</text><text x="134" y="169" fill="#c3ccd6" font-family="JetBrains Mono,monospace" font-size="9.5">ARM Cortex-M · Embedded C</text><text x="134" y="185" fill="#9fb4cc" font-family="JetBrains Mono,monospace" font-size="9.5">RTOS · Drivers · Bootloader</text><circle cx="302" cy="132" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.25;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="230" y="239" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">CAN · BLE · Ethernet</text><rect x="120" y="246" width="200" height="72" rx="12" fill="#ffffff" stroke="#d9dde2"/><text x="134" y="266" fill="#3d6a9e" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">CONNECTIVITY</text><text x="134" y="284" fill="#1f2a37" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Network &amp; servers</text><text x="134" y="301" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">TCP/IP · UDP · Databases</text><rect x="120" y="350" width="200" height="72" rx="12" fill="#ffffff" stroke="#d9dde2"/><text x="134" y="370" fill="#3d6a9e" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">SOFTWARE</text><text x="134" y="388" fill="#1f2a37" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Applications</text><text x="134" y="405" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">Desktop · Mobile · Dashboards</text><rect x="6" y="128" width="98" height="72" rx="12" fill="#ffffff" stroke="#d9dde2"/><text x="20" y="162.0" fill="#1f2a37" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Power</text><text x="20" y="179.0" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">Regulation</text><text x="20" y="190" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">ESD · Surge</text><rect x="336" y="128" width="98" height="72" rx="12" fill="#ffffff" stroke="#d9dde2"/><text x="350" y="162.0" fill="#1f2a37" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Test</text><text x="350" y="179.0" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">SWD · Scope</text><text x="350" y="190" fill="#6b7682" font-family="JetBrains Mono,monospace" font-size="9.5">Production</text><rect x="1" y="12" width="438" height="212" rx="18" fill="none" stroke="#3d6a9e" stroke-dasharray="4 5" opacity=".55"/><text x="220" y="240" fill="#3d6a9e" font-family="Inter,system-ui,sans-serif" font-size="0">.</text><text x="16" y="4" fill="#3d6a9e" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="600">THE BOARD · PCB DESIGN</text></svg>
+   <figcaption class="cap">From silicon to software: every layer of a connected embedded product.</figcaption>
+  </figure>
+ </div>
+
+ <section id="projects">
+  <div class="wrap">
+   <p class="eyebrow rv">Featured work</p>
+   <h2 class="rv">Hardware-software co-design across the whole system stack</h2>
+   <p class="sub rv">Connected security hardware depends on reliable real-time firmware, scalable control software, and robust production test. I deliver across all three, with end-to-end ownership from requirements to field deployment.</p>
+   <ol class="feat">
+    <li class="card rv">
+     <span class="num">1</span>
+     <p class="tag">Real-time embedded firmware · RTOS</p>
+     <h3>Networked door controller firmware</h3>
+     <p>Sole firmware owner for a mission-critical, multi-master access controller, commanded in real time by an industrial fieldbus, PC software, card readers and a mobile app.</p>
+     <ul>
+      <li>Shipped a new product variant as a firmware-only feature, with zero hardware respin</li>
+      <li>Built a hardware-in-the-loop (HIL) release gate replicating the customer's fieldbus</li>
+      <li>Root-caused chronic field faults, including a concurrency race condition</li>
+     </ul>
+     <div class="tags"><span>C</span><span>STM32</span><span>FreeRTOS</span><span>LwIP</span><span>DeviceNet</span><span>Wiegand</span></div><a class="cs" href="projects/project-1/">Case study <svg class="i"><use href="#arrow"/></svg></a>
+    </li>
+    <li class="card rv">
+     <span class="num">2</span>
+     <p class="tag">Client-server architecture · C# / .NET</p>
+     <h3>Scalable multi-user control and alarm platform</h3>
+     <p>Re-architected a single-user utility into a scalable client-server platform for control rooms, with a resilient, rate-limited event pipeline into a third-party alarm platform.</p>
+     <ul>
+      <li>One codebase, three deployment roles: server, operator client, field tool</li>
+      <li>High availability: graceful degradation when the database is offline</li>
+      <li>RBAC, encrypted credentials and audit-ready PDF incident reporting</li>
+     </ul>
+     <div class="tags"><span>C#</span><span>WinForms</span><span>MySQL</span><span>UDP/TCP</span><span>log4net</span></div><a class="cs" href="projects/project-2/">Case study <svg class="i"><use href="#arrow"/></svg></a>
+    </li>
+    <li class="card rv">
+     <span class="num">3</span>
+     <p class="tag">OTA updates · Bootloaders · Fail-safe design</p>
+     <h3>Fail-safe remote firmware update (OTA)</h3>
+     <p>Delivered fail-safe, over-the-network firmware updates and remote configuration for a heterogeneous fleet of deployed embedded devices.</p>
+     <ul>
+      <li>Multiple hardware variants across two processor families</li>
+      <li>Fault-injection tested: zero bricked units after power and network cuts mid-update</li>
+      <li>Protocol extended with full backward compatibility for the installed base</li>
+     </ul>
+     <div class="tags"><span>C#/.NET</span><span>Bootloaders</span><span>UDP</span><span>Wireshark</span></div><a class="cs" href="projects/project-3/">Case study <svg class="i"><use href="#arrow"/></svg></a>
+    </li>
+   </ol>
+   <ol class="flow">
+    <li class="rv"><span class="num">1</span>Edge decision: the controller's real-time firmware authenticates the credential and actuates the lock.</li>
+    <li class="rv"><span class="num">2</span>Telemetry streams over UDP to the client-server platform for live, multi-operator monitoring.</li>
+    <li class="rv"><span class="num">3</span>Critical events are forwarded, rate-limited, to the third-party alarm monitoring platform.</li>
+    <li class="rv"><span class="num">4</span>Fail-safe OTA updates close the loop, keeping the deployed fleet current over the same network.</li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="work">
+  <div class="wrap">
+   <p class="eyebrow rv">More work</p>
+   <h2 class="rv">Hardware quality and manufacturing systems</h2>
+   <p class="sub rv">Beyond firmware and software: production test, failure analysis and the systems that keep a factory running. Source code and design files belong to my employer.</p>
+   <ul class="more">
+    <li class="row rv">
+     <span class="ico"><svg><use href="#net"/></svg></span>
+     <div><h3>Root cause analysis: Ethernet field failure across 300+ units</h3>
+     <p class="meta">Failure analysis · Component quality · Engineering change (ECN) · QA release</p>
+     <p>Led a cross-functional failure investigation that traced a 300+ unit field failure to a component-level root cause. Drove the engineering change into the BOM and schematic, restored the production test fixture, and took ownership of test, RMA repair and final QA sign-off for two product lines.</p><a class="cs" href="projects/project-4/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
+    </li>
+    <li class="row rv">
+     <span class="ico"><svg><use href="#db"/></svg></span>
+     <div><h3>Digital transformation of production-critical MRP ordering</h3>
+     <p class="meta">Project management · ERP integration · Risk management · Stakeholder management</p>
+     <p>Owned the replacement of a single-point-of-failure spreadsheet behind all PCBA procurement with two multi-user, ERP-integrated applications. De-risked delivery with parallel-run acceptance criteria, a risk register and a phased cutover. Legacy process decommissioned, with about 70% faster BOM capture.</p><a class="cs" href="projects/project-5/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
+    </li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="background">
+  <div class="wrap two">
+   <div>
+    <p class="eyebrow rv">Background</p>
+    <h2 class="rv">What I do day to day</h2>
+    <ol class="tl" style="margin-top:32px">
+     <li class="rv"><p class="when">Now</p><h3>Electronic Engineer: Embedded Systems, access control &amp; security</h3>
+      <p>End-to-end ownership of embedded product development: real-time firmware (embedded C, STM32, FreeRTOS), hardware fault diagnosis, network protocol debugging (UDP/TCP, Ethernet, CAN), C#/.NET client-server and manufacturing systems, automated production test, and on-site commissioning. Cross-functional work with production, procurement and customers.</p></li>
+     <li class="rv"><p class="when">2021</p><h3>Candidate Engineer, ECSA</h3>
+      <p>Registered with the Engineering Council of South Africa; working towards Professional Engineer.</p></li>
+     <li class="rv"><p class="when">2017 – 2020</p><h3>BEng Electrical and Electronic Engineering</h3>
+      <p>University of Johannesburg.</p></li>
+    </ol>
+   </div>
+   <div>
+    <p class="eyebrow rv">Certifications</p>
+    <h3 class="rv" style="margin-bottom:12px;font-size:22px">Cybersecurity for embedded and connected systems</h3>
+    <p class="rv" style="color:var(--muted);font-size:15.5px;margin-bottom:20px">Connected access-control hardware is a security product. I pair embedded engineering with security fundamentals: network and packet analysis, SIEM and log analysis, incident response and least-privilege design.</p>
+    <ul class="certs">
+     <li class="rv"><a class="cert" href="https://app.letsdefend.io/certificate/show/6c3ce4e1-76dd-49f5-acb4-a8f406735728" target="_blank" rel="noopener"><span>SOC Analyst Learning Path<small>LetsDefend · 2026 · SIEM, incident response, phishing analysis</small></span><span class="vf">Verify ↗</span></a></li>
+     <li class="rv"><a class="cert" href="https://www.coursera.org/account/accomplishments/specialization/LNMT3Y32QI1O" target="_blank" rel="noopener"><span>Google Cybersecurity Professional Certificate<small>Google via Coursera · NIST CSF, network security, Linux, SQL, Python</small></span><span class="vf">Verify ↗</span></a></li>
+     <li class="rv"><a class="cert" href="https://tryhackme.com/certificate/THM-AYOXTJOSTR" target="_blank" rel="noopener"><span>Cyber Security 101<small>TryHackMe · networking, Linux, cryptography basics</small></span><span class="vf">Verify ↗</span></a></li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="skills">
+  <div class="wrap">
+   <p class="eyebrow rv">Skills</p>
+   <h2 class="rv" style="margin-bottom:24px">Technical skills</h2>
+   <p class="sub rv" style="margin-bottom:40px">Embedded systems · Firmware development · PCB design · Analog &amp; power electronics · EMC · DFM · Hardware-software integration · IoT and connected devices · Design for test (DFT) · Root cause analysis · Product lifecycle management</p>
+   <div class="skills">
+    <div class="sk rv"><h3>Embedded firmware</h3><ul><li>Embedded C</li><li>C++</li><li>STM32F4/F7 (ARM Cortex-M)</li><li>ESP32</li><li>nRF52</li><li>PIC</li><li>Low-power design</li><li>RTOS</li><li>FreeRTOS</li><li>LwIP TCP/IP stack</li><li>Interrupts &amp; DMA</li><li>Timers &amp; state machines</li><li>Peripheral drivers (HAL)</li><li>Bootloaders</li><li>Dual-bank OTA updates</li><li>SWD debugging</li></ul></div>
+    <div class="sk rv"><h3>Communication protocols</h3><ul><li>UART</li><li>SPI</li><li>I2C</li><li>I2S</li><li>CAN</li><li>DeviceNet</li><li>RS-485</li><li>Wiegand</li><li>BLE</li><li>Ethernet (RMII / MDIO)</li><li>Modbus RTU / TCP</li><li>TCP/IP</li><li>UDP</li></ul></div>
+    <div class="sk rv"><h3>Hardware &amp; PCB design</h3><ul><li>Altium Designer</li><li>KiCad</li><li>OrCAD</li><li>Eagle</li><li>Schematic capture</li><li>PCB layout</li><li>Mixed-signal design</li><li>Ethernet PHY / switch</li><li>MOSFET outputs</li><li>Power conversion</li><li>ESD / surge protection</li><li>I2S / I2C codecs</li><li>Signal integrity</li><li>Impedance-controlled routing</li><li>Differential pairs</li></ul></div>
+    <div class="sk rv"><h3>Analog, power &amp; simulation</h3><ul><li>LTspice / SPICE simulation</li><li>Op-amp circuits</li><li>Active &amp; passive filters</li><li>Sensor signal conditioning</li><li>ADC front-end design</li><li>Buck / boost converters</li><li>LDO selection</li><li>Thermal analysis</li></ul></div>
+    <div class="sk rv"><h3>EMC &amp; manufacturing (DFM)</h3><ul><li>Design for EMC</li><li>EMI pre-compliance testing</li><li>Grounding &amp; shielding</li><li>CE / IEC standards</li><li>Design for manufacture</li><li>IPC-A-610</li><li>Gerbers &amp; panelisation</li><li>Fab &amp; assembly house liaison</li></ul></div>
+    <div class="sk rv"><h3>Software &amp; systems</h3><ul><li>C# / .NET</li><li>WinForms, WPF</li><li>Multithreading</li><li>MySQL</li><li>Client-server</li><li>RBAC</li><li>PDF reporting</li><li>Android</li><li>Python</li><li>Linux</li><li>Embedded Linux (Yocto / Buildroot)</li><li>Git</li><li>CI/CD (GitHub Actions / Jenkins)</li></ul></div>
+    <div class="sk rv"><h3>Test, QA &amp; bench</h3><ul><li>Design for test (DFT)</li><li>Automated test equipment</li><li>Hardware validation</li><li>Test jig repair</li><li>Root cause analysis</li><li>Failure analysis</li><li>Component-level diagnostics</li><li>Oscilloscope</li><li>SMD hot-air rework</li><li>Logic analyser</li><li>Protocol analyser</li><li>Function generator</li><li>Bench power supply</li><li>Wireshark</li><li>ST-LINK / SWD</li><li>Python test automation</li><li>8D reports</li></ul></div>
+    <div class="sk rv"><h3>Manufacturing &amp; NPI</h3><ul><li>MRP / ERP</li><li>BOM management</li><li>Engineering change control</li><li>Component obsolescence</li><li>Excel VBA</li><li>Dolibarr ERP</li></ul></div>
+    <div class="sk rv"><h3>Project management</h3><ul><li>Requirements engineering</li><li>Stakeholder management</li><li>Risk registers</li><li>Acceptance testing</li><li>Cutover planning</li><li>Staged delivery</li><li>Agile / Scrum</li><li>Jira</li><li>Technical specs &amp; test plans</li><li>User manuals</li><li>Mentoring &amp; training</li><li>Customer-facing commissioning</li></ul></div>
+    <div class="sk rv"><h3>Industrial &amp; standards</h3><ul><li>Modbus RTU / TCP</li><li>RS-485</li><li>PLC integration</li><li>Fieldbus (CAN / DeviceNet)</li><li>IEC 61508 functional safety</li><li>ISO 9001 quality systems</li><li>8D problem solving</li></ul></div>
+    <div class="sk rv"><h3>Cybersecurity</h3><ul><li>Network security fundamentals</li><li>OSI &amp; TCP/IP model</li><li>Packet analysis (Wireshark)</li><li>SIEM &amp; log analysis</li><li>Incident response</li><li>Threat analysis</li><li>Phishing analysis</li><li>NIST CSF</li><li>Cryptography basics</li><li>Linux command line</li><li>SQL</li><li>Python basics</li></ul></div>
+    <div class="sk rv"><h3>Embedded &amp; IoT security</h3><ul><li>Secure device configuration</li><li>Encrypted credential storage</li><li>Role-based access control</li><li>Least-privilege design</li><li>Rate limiting</li><li>Fail-safe firmware updates</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <div class="wrap" id="contact">
+  <div class="contact rv">
+   <h2>Hiring an embedded or electronic engineer? Let's talk.</h2>
+   <p class="sub">Open to embedded systems, firmware, hardware design and test engineering roles. LinkedIn is the fastest way to reach me.</p>
+   <div class="ctas" style="margin:0">
+    <a class="btn light" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>Message me on LinkedIn</a>
+    <!-- Replace YOUR-EMAIL with your real address, then remove this comment -->
+    <a class="btn" href="mailto:YOUR-EMAIL"><svg class="i"><use href="#mail"/></svg>Email</a>
+   </div>
+  </div>
+ </div>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> Tinashe Chingwaru · Cape Town</div></footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
