@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real-time firmware for a multi-interface networked controller | Tinashe Chingwaru</title>
-<meta name="description" content="Sole firmware owner for a safety-critical networked controller that arbitrates real-time commands from a fieldbus, PC software, peripheral inputs and a mobile app.">
+<meta name="description" content="Sole firmware owner for a safety-critical, multi-master embedded controller: real-time embedded C on STM32 (ARM Cortex-M4) with FreeRTOS and LwIP, arbitrating commands from a fieldbus, PC software, peripheral inputs and a mobile app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -171,19 +171,19 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
 </header>
 <main id="main" class="wrap">
  <a class="back" href="../../#projects"><svg class="i" style="transform:rotate(180deg)"><use href="#arrow"/></svg>All projects</a>
- <div class="ph"><span class="ico"><svg><use href="#chip"/></svg></span><div><p>Real-time embedded firmware · RTOS</p><h1>Real-time firmware for a multi-interface networked controller</h1></div></div>
- <p class="lead">Sole firmware owner for a safety-critical networked controller that arbitrates real-time commands from a fieldbus, PC software, peripheral inputs and a mobile app.</p>
+ <div class="ph"><span class="ico"><svg><use href="#chip"/></svg></span><div><p>Real-time embedded firmware · RTOS · Firmware architecture</p><h1>Real-time firmware for a multi-interface networked controller</h1></div></div>
+ <p class="lead">Sole firmware owner for a safety-critical, multi-master embedded controller: real-time embedded C on STM32 (ARM Cortex-M4) with FreeRTOS and LwIP, arbitrating commands from a fieldbus, PC software, peripheral inputs and a mobile app.</p>
  <dl class="facts">
   <div><dt>For</dt><dd>Employer (details covered by NDA)</dd></div>
   <div><dt>My role</dt><dd>Sole firmware engineer, end-to-end ownership</dd></div>
   <div><dt>Area</dt><dd>Embedded firmware · Industrial networking</dd></div>
  </dl>
- <div class="tags"><span>Embedded C</span><span>STM32 / ARM Cortex-M4</span><span>FreeRTOS</span><span>LwIP TCP/IP</span><span>CAN / DeviceNet</span><span>SWD debugging</span></div>
+ <div class="tags"><span>Embedded C</span><span>STM32 / ARM Cortex-M4</span><span>FreeRTOS</span><span>RTOS concurrency</span><span>LwIP TCP/IP</span><span>CAN / DeviceNet</span><span>Hardware-in-the-loop (HIL)</span><span>Finite state machines</span><span>SWD debugging</span><span>Root cause analysis</span></div>
  <div class="body">
-  <h2>The challenge</h2><p>A safety-critical controller arbitrating commands from several independent interfaces in real time. The product carried long-standing intermittent field faults that resisted diagnosis, and the business needed new product variants shipped without a hardware respin.</p>
-  <h2>What I built</h2><ul><li>Architected and shipped a new product variant end to end as a firmware-only feature, with zero hardware changes or BOM impact</li><li>Root-caused and eliminated long-standing intermittent field faults, including a concurrency race condition</li><li>Re-engineered fragile flag-based sequencing into deterministic, timer-driven state machines for predictable real-time behaviour</li></ul>
-  <h2>Approach &amp; engineering</h2><ul><li>Built a hardware-in-the-loop (HIL) bench replicating the target fieldbus network and made it a pass/fail release gate</li><li>On-target debugging over SWD to isolate timing-dependent defects that only reproduced under live network load</li><li>Concurrency analysis across RTOS tasks, interrupts and the LwIP stack</li></ul>
-  <h2>Impact</h2><ul><li>Every firmware release is now validated against a HIL release gate before it ships</li><li>Chronic field failures closed out, improving reliability and reducing support burden</li><li>New product variants delivered in software, cutting time-to-market and avoiding hardware cost</li></ul>
+  <h2>The challenge</h2><p>A safety-critical, multi-master embedded system arbitrating commands from several independent interfaces in real time. The product carried long-standing intermittent field faults that resisted diagnosis, and the business needed new product variants delivered without a hardware respin.</p>
+  <h2>What I built</h2><ul><li>Architected and shipped a new product variant end to end as a firmware-only feature: zero hardware changes, zero BOM impact</li><li>Root-caused and eliminated long-standing intermittent field faults, including an RTOS concurrency race condition</li><li>Refactored fragile flag-based sequencing into deterministic, timer-driven finite state machines for predictable real-time behaviour</li></ul>
+  <h2>Approach &amp; engineering</h2><ul><li>Built a hardware-in-the-loop (HIL) test bench replicating the target fieldbus network and made it a pass/fail release gate</li><li>On-target debugging over SWD to isolate timing-dependent defects that only reproduced under live network load</li><li>Concurrency and timing analysis across RTOS tasks, interrupt service routines and the LwIP TCP/IP stack</li></ul>
+  <h2>Impact</h2><ul><li>Every firmware release is validated against the HIL release gate before it ships</li><li>Chronic field failures closed out, improving product reliability and reducing support burden</li><li>New product variants delivered in software, cutting time-to-market and avoiding hardware cost</li></ul>
   <p class="note">This is employer work, so the source code and design files aren't public. I'm happy to talk through it in more detail.</p>
  </div>
  <nav class="next" aria-label="More">

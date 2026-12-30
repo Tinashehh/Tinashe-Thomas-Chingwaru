@@ -41,7 +41,7 @@ Electronic engineer working across the **full product lifecycle** of networked e
 | 3 | [Fail-safe over-the-air (OTA) firmware updates](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-3/) | Bootloaders · OTA · backward-compatible protocol design |
 | 4 | [Root cause analysis: fleet-wide Ethernet field failure](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-4/) | Failure analysis · component diagnostics · ECN · QA release |
 | 5 | [Digital transformation of production-critical MRP ordering](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-5/) | Open-source ERP integration · C# / .NET · MySQL · risk management |
-| 6 | Distributed sensor-network monitoring system | Sensor networks · power-line communication · signal processing · system testing |
+| 6 | [Distributed sensor-network monitoring system](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-6/) | Sensor networks · power-line communication · signal processing · system testing |
 
 > These projects are employer work, so source code and design files are not public.
 
@@ -72,7 +72,7 @@ A static site: hand-written HTML and CSS with a little vanilla JavaScript, no fr
 
 ```
 index.html              Home page
-projects/project-1..5/  Project case studies
+projects/project-1..6/  Project case studies
 ```
 
 ---

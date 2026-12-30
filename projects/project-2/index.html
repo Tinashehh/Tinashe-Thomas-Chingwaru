@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scalable multi-user client-server platform | Tinashe Chingwaru</title>
-<meta name="description" content="Re-architected a single-user Windows utility into a multi-user C#/.NET client-server platform for operations teams managing a fleet of networked devices, with a rate-limited event pipeline to an external monitoring platform.">
+<meta name="description" content="Re-architected a single-user Windows utility into a scalable, multi-user C#/.NET client-server platform for operations teams managing a fleet of networked devices, with a resilient, rate-limited event pipeline to an external monitoring platform.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -171,18 +171,18 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
 </header>
 <main id="main" class="wrap">
  <a class="back" href="../../#projects"><svg class="i" style="transform:rotate(180deg)"><use href="#arrow"/></svg>All projects</a>
- <div class="ph"><span class="ico"><svg><use href="#net"/></svg></span><div><p>Client-server architecture · C# / .NET</p><h1>Scalable multi-user client-server platform</h1></div></div>
- <p class="lead">Re-architected a single-user Windows utility into a multi-user C#/.NET client-server platform for operations teams managing a fleet of networked devices, with a rate-limited event pipeline to an external monitoring platform.</p>
+ <div class="ph"><span class="ico"><svg><use href="#net"/></svg></span><div><p>Client-server architecture · C# / .NET · Systems integration</p><h1>Scalable multi-user client-server platform</h1></div></div>
+ <p class="lead">Re-architected a single-user Windows utility into a scalable, multi-user C#/.NET client-server platform for operations teams managing a fleet of networked devices, with a resilient, rate-limited event pipeline to an external monitoring platform.</p>
  <dl class="facts">
   <div><dt>For</dt><dd>Employer (details covered by NDA)</dd></div>
   <div><dt>My role</dt><dd>Software architect and developer</dd></div>
   <div><dt>Area</dt><dd>Operations software · Device fleet management</dd></div>
  </dl>
- <div class="tags"><span>C# / .NET</span><span>WinForms</span><span>MySQL</span><span>UDP / TCP sockets</span><span>Multithreading</span><span>log4net</span><span>Wireshark</span></div>
+ <div class="tags"><span>C# / .NET</span><span>WinForms</span><span>MySQL</span><span>Client-server architecture</span><span>UDP / TCP sockets</span><span>Multithreading</span><span>RBAC</span><span>Encrypted credential storage</span><span>log4net</span><span>Wireshark</span></div>
  <div class="body">
-  <h2>The challenge</h2><p>Several operators work against the same fleet of devices, but the tool was single-user and stateful. Device events also had to reach an external monitoring platform reliably without flooding it during event storms.</p>
-  <h2>What I built</h2><ul><li>Single codebase deployable in three roles: server, operator client or field technician tool, talking to devices natively over UDP</li><li>Role-based access control (RBAC) with encrypted credential storage, applying least-privilege principles</li><li>Automated, timestamped PDF incident reporting for audit and compliance</li><li>Rate limiting and flow control on the monitoring integration to protect the downstream platform</li></ul>
-  <h2>Approach &amp; engineering</h2><ul><li>Designed for high availability: graceful degradation to a cached local device list when the database is unreachable</li><li>Asynchronous, multithreaded logging pipeline to keep the UI responsive under heavy event throughput</li><li>Protocol extension validated at packet level in Wireshark</li></ul>
+  <h2>The challenge</h2><p>Several operators work against the same fleet of networked devices, but the tool was single-user and stateful. Device events also had to reach an external monitoring platform reliably, without flooding it during event storms.</p>
+  <h2>What I built</h2><ul><li>Single codebase deployable in three roles (server, operator client or field technician tool), talking to devices natively over UDP</li><li>Role-based access control (RBAC) with encrypted credential storage, following least-privilege, secure-by-design principles</li><li>Automated, timestamped PDF incident reporting for audit trails and compliance</li><li>Rate limiting and flow control on the third-party integration to protect the downstream platform</li></ul>
+  <h2>Approach &amp; engineering</h2><ul><li>Designed for high availability: graceful degradation to a cached local device list when the database is unreachable</li><li>Asynchronous, multithreaded logging pipeline keeps the UI responsive under high event throughput</li><li>Network protocol extension validated at packet level in Wireshark</li></ul>
   <h2>Impact</h2><ul><li>Concurrent multi-operator workflows on a shared device fleet</li><li>Built automated hardware test tooling that cut per-unit test time by about 75% (about 20 minutes to under 5)</li></ul>
   <p class="note">This is employer work, so the source code and design files aren't public. I'm happy to talk through it in more detail.</p>
  </div>

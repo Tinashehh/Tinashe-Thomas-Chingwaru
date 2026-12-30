@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fail-safe over-the-air (OTA) firmware updates | Tinashe Chingwaru</title>
-<meta name="description" content="Delivered fail-safe remote firmware updates and configuration for a mixed fleet of embedded devices across multiple hardware variants and processor families.">
+<meta name="description" content="Delivered fail-safe over-the-air (OTA) firmware updates and remote device configuration for a mixed fleet of embedded devices across multiple hardware variants and processor families, with zero bricked units under fault injection.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -171,19 +171,19 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
 </header>
 <main id="main" class="wrap">
  <a class="back" href="../../#projects"><svg class="i" style="transform:rotate(180deg)"><use href="#arrow"/></svg>All projects</a>
- <div class="ph"><span class="ico"><svg><use href="#chip"/></svg></span><div><p>OTA updates · Bootloaders · Fail-safe design</p><h1>Fail-safe over-the-air (OTA) firmware updates</h1></div></div>
- <p class="lead">Delivered fail-safe remote firmware updates and configuration for a mixed fleet of embedded devices across multiple hardware variants and processor families.</p>
+ <div class="ph"><span class="ico"><svg><use href="#chip"/></svg></span><div><p>OTA updates · Bootloaders · Fail-safe design · Device management</p><h1>Fail-safe over-the-air (OTA) firmware updates</h1></div></div>
+ <p class="lead">Delivered fail-safe over-the-air (OTA) firmware updates and remote device configuration for a mixed fleet of embedded devices across multiple hardware variants and processor families, with zero bricked units under fault injection.</p>
  <dl class="facts">
   <div><dt>For</dt><dd>Employer (details covered by NDA)</dd></div>
   <div><dt>My role</dt><dd>Design, development and validation</dd></div>
   <div><dt>Area</dt><dd>Connected devices · Fleet maintenance</dd></div>
  </dl>
- <div class="tags"><span>C# / .NET</span><span>OTA firmware update</span><span>Bootloaders</span><span>Fail-safe design</span><span>Backward compatibility</span><span>UDP</span><span>Wireshark</span></div>
+ <div class="tags"><span>OTA firmware updates</span><span>Bootloaders</span><span>Fail-safe design</span><span>Fault-injection testing</span><span>Backward compatibility</span><span>Remote device management</span><span>C# / .NET</span><span>UDP</span><span>Wireshark</span><span>Technical documentation</span></div>
  <div class="body">
-  <h2>The challenge</h2><p>Firmware maintenance required physical access to each device. The business needed remote updates across multiple hardware variants and processor families, with zero tolerance for bricking units in the field.</p>
-  <h2>What I built</h2><ul><li>Remote firmware update pipeline supporting multiple device variants across multiple processor families</li><li>Extended the update protocol with full backward compatibility for the installed base</li><li>Fixed configuration persistence defects and verified integrity across power cycles</li><li>Authored illustrated technical documentation for field deployment</li></ul>
-  <h2>Approach &amp; engineering</h2><ul><li>Fault-injection testing: deliberately cut power and network mid-transfer to prove recoverability</li><li>Packet-level protocol validation in Wireshark</li></ul>
-  <h2>Impact</h2><ul><li>Zero bricked devices across all interrupted-update fault-injection tests</li><li>Field teams can update and configure the fleet remotely, reducing site visits and downtime</li></ul>
+  <h2>The challenge</h2><p>Firmware maintenance required physical access to each device. The business needed remote updates across multiple hardware variants and processor families, with zero tolerance for bricked units in the field.</p>
+  <h2>What I built</h2><ul><li>End-to-end remote firmware update pipeline supporting multiple device variants across multiple processor families</li><li>Extended the update protocol with full backward compatibility for the installed base</li><li>Fixed configuration persistence defects and verified data integrity across power cycles</li><li>Authored illustrated technical documentation for field deployment</li></ul>
+  <h2>Approach &amp; engineering</h2><ul><li>Fault-injection and robustness testing: deliberately cut power and network mid-transfer to prove recoverability</li><li>Packet-level protocol validation in Wireshark</li></ul>
+  <h2>Impact</h2><ul><li>Zero bricked devices across all interrupted-update fault-injection tests</li><li>Field teams update and configure the fleet remotely, reducing site visits and downtime</li></ul>
   <p class="note">This is employer work, so the source code and design files aren't public. I'm happy to talk through it in more detail.</p>
  </div>
  <nav class="next" aria-label="More">
