@@ -86,7 +86,11 @@ h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
 .tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
 .tl .when{font-size:14px;color:var(--soft);margin-bottom:2px}
 .tl p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:44em}
-.tl ul{list-style:none;display:grid;gap:6px;margin-top:10px;max-width:44em}
+.tl ul{list-style:none;display:grid;gap:6px;margin-top:8px;max-width:44em}
+.tl .stage{margin-top:18px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;max-width:46em}
+.tl .stg{color:var(--ink);font-size:15px;margin-top:0}
+.tl .res{color:var(--ink);font-size:14.5px;margin-top:10px}
+.tl .tools{font-size:14.5px;margin-top:16px}
 .tl li li{padding:0 0 0 16px;color:var(--muted);font-size:15px}
 .tl li li::before{left:0;top:9px;width:6px;height:6px;border:0;background:var(--accent)}
 .two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
@@ -271,9 +275,13 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
     <p class="eyebrow rv">Experience</p>
     <h2 class="rv">Role, registration and education</h2>
     <ol class="tl" style="margin-top:32px">
-     <li class="rv"><p class="when">2022 – present</p><h3>Electronic and Embedded Engineer</h3>
-      <p>Electronics manufacturer, security and industrial systems</p>
-      <ul><li>Develop and maintain embedded C firmware for networked controllers on ARM Cortex-M and dsPIC</li><li>Design schematics and PCBs, and take boards from prototype to production</li><li>Build C#/.NET tools for device configuration, network firmware updates and monitoring</li><li>Diagnose field failures to component level and drive design changes</li><li>Run production testing, test-jig development and final QA sign-off</li><li>Support on-site commissioning and work with clients on requirements</li></ul></li>
+     <li class="rv"><p class="when">2022 – present</p><h3>Embedded Firmware / Software Engineer</h3>
+      <p>Electronics manufacturer, security and industrial systems · Joined as Junior Electronic Embedded Software Engineer</p>
+      <div class="stage"><p class="stg"><strong>Stage 1</strong> · 2022–23 · Engineering software and network firmware updates</p><ul><li>Added network firmware updates and remote device settings to a C#/.NET configuration tool</li><li>Extended a UDP device protocol with full backward compatibility for installed units</li><li>Investigated and fixed inherited faults in the existing tool</li><li>Wrote the user manual and technical documentation</li></ul><p class="res"><strong>Result:</strong> Fail-safe updates with zero failed units in power and network fault-injection testing</p></div>
+      <div class="stage"><p class="stg"><strong>Stage 2</strong> · 2023–24 · Hardware, test and production quality</p><ul><li>Component-level fault-finding and repair of field returns</li><li>Rebuilt production test jigs and took over production testing</li><li>Took on final QA release authority for finished units</li><li>Led the root cause analysis of a fleet-wide Ethernet field failure</li></ul><p class="res"><strong>Result:</strong> Drove the design change into the BOM and schematic, and brought the test fixture to zero false failures</p></div>
+      <div class="stage"><p class="stg"><strong>Stage 3</strong> · 2024–25 · Firmware ownership and systems software</p><ul><li>Responsible for every firmware release of safety-critical networked controllers, each decided on test results</li><li>Delivered new product variants in firmware only, gated by a hardware-in-the-loop test bench</li><li>Designed and built a multi-user .NET client-server system with role-based access and event forwarding</li><li>Delivered an ERP-integrated production planning (MRP) system</li></ul><p class="res"><strong>Result:</strong> Root-caused long-standing field faults, including an RTOS race condition, and about 70% faster BOM capture</p></div>
+      <div class="stage"><p class="stg"><strong>Stage 4</strong> · 2025 – present · System design</p><ul><li>Designed a distributed sensor-network system end to end: architecture, component selection and every board</li><li>Wrote the controller and sensor firmware and the new detection software</li><li>Field nodes communicate with the central controller over power-line communication</li><li>Signed the engineering checks on each board, backed by structured testing</li></ul><p class="res"><strong>Result:</strong> One system spanning hardware, firmware and software, owned from architecture to test</p></div>
+      <p class="tools"><strong>Tools:</strong> STM32CubeIDE · Atollic TrueSTUDIO · Visual Studio · KiCad · Altium Designer · LTspice · Wireshark · ST-LINK/SWD · Oscilloscope · Git · MySQL</p></li>
      <li class="rv"><p class="when">2021</p><h3>ECSA Candidate Engineer</h3>
       <p>Registered with the Engineering Council of South Africa; working toward Professional Engineer (Pr Eng).</p></li>
      <li class="rv"><p class="when">2017 – 2020</p><h3>BEng Electrical and Electronic Engineering</h3>
