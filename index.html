@@ -86,6 +86,9 @@ h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
 .tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
 .tl .when{font-size:14px;color:var(--soft);margin-bottom:2px}
 .tl p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:44em}
+.tl ul{list-style:none;display:grid;gap:6px;margin-top:10px;max-width:44em}
+.tl li li{padding:0 0 0 16px;color:var(--muted);font-size:15px}
+.tl li li::before{left:0;top:9px;width:6px;height:6px;border:0;background:var(--accent)}
 .two{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
 .certs{list-style:none;display:grid;gap:12px}
 .certs li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:15px}
@@ -153,7 +156,7 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
  <div class="wrap">
   <a class="brand" href="#top"><span class="mono">TC</span>Tinashe Chingwaru</a>
   <nav aria-label="Sections">
-   <a href="#projects">Projects</a><a href="#work">Work</a><a href="#background">Background</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+   <a href="#projects">Projects</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn dark" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg><span>LinkedIn</span></a>
  </div>
@@ -262,16 +265,17 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
   </div>
  </section>
 
- <section id="background">
+ <section id="experience">
   <div class="wrap two">
    <div>
-    <p class="eyebrow rv">Background</p>
-    <h2 class="rv">What I do day to day</h2>
+    <p class="eyebrow rv">Experience</p>
+    <h2 class="rv">Experience</h2>
     <ol class="tl" style="margin-top:32px">
-     <li class="rv"><p class="when">Now</p><h3>Electronic Engineer: Embedded Systems</h3>
-      <p>End-to-end ownership of embedded product development: real-time firmware (embedded C, STM32, FreeRTOS), hardware fault diagnosis, network protocol debugging (UDP/TCP, Ethernet, CAN), C#/.NET client-server and manufacturing systems, automated production test, and on-site commissioning. Cross-functional work with production, procurement and customers.</p></li>
-     <li class="rv"><p class="when">2021</p><h3>Candidate Engineer, ECSA</h3>
-      <p>Registered with the Engineering Council of South Africa; working towards Professional Engineer.</p></li>
+     <li class="rv"><p class="when">2022 – present</p><h3>Electronic and Embedded Engineer</h3>
+      <p>Electronics manufacturer, security and industrial systems</p>
+      <ul><li>Develop and maintain embedded C firmware for networked controllers on ARM Cortex-M and dsPIC</li><li>Design schematics and PCBs, and take boards from prototype to production</li><li>Build C#/.NET tools for device configuration, network firmware updates and monitoring</li><li>Diagnose field failures to component level and drive design changes</li><li>Run production testing, test-jig development and final QA sign-off</li><li>Support on-site commissioning and work with clients on requirements</li></ul></li>
+     <li class="rv"><p class="when">2021</p><h3>ECSA Candidate Engineer</h3>
+      <p>Registered with the Engineering Council of South Africa; working toward Professional Engineer (Pr Eng).</p></li>
      <li class="rv"><p class="when">2017 – 2020</p><h3>BEng Electrical and Electronic Engineering</h3>
       <p>University of Johannesburg.</p></li>
     </ol>
