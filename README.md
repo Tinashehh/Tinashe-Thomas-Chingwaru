@@ -11,11 +11,11 @@
 
 ## About
 
-Electronic engineer working across the **full product lifecycle** of connected embedded products for mission-critical access control, intercom and security systems:
+Electronic engineer working across the **full product lifecycle** of networked embedded products for security and industrial systems:
 
 - **PCB design** in Altium Designer and KiCad, with **analog, power and EMC** design and **DFM**
 - **Real-time embedded C/C++ firmware** on STM32 / ARM Cortex-M with FreeRTOS
-- **Protocols:** UART, SPI, I2C, I2S, CAN / DeviceNet, RS-485, Wiegand, BLE, Ethernet, TCP/IP (LwIP), UDP
+- **Protocols:** UART, SPI, I2C, I2S, CAN / DeviceNet, RS-485, power-line communication, BLE, Ethernet, TCP/IP (LwIP), UDP
 - **Cybersecurity:** network security, SIEM and log analysis, incident response, embedded and IoT security
 - **C# / .NET** client-server and manufacturing software
 - **Design for test (DFT)**, automated production test and QA release
@@ -27,29 +27,30 @@ Electronic engineer working across the **full product lifecycle** of connected e
 
 | Result | What changed |
 |---|---|
-| **300+ units** | Field failure traced to a component-level root cause, with an engineering change made to the BOM and schematic |
+| **Fleet-wide** | Field failure traced to a component-level root cause, with an engineering change made to the BOM and schematic |
 | **75% less test time** | Per-unit hardware test cut from about 20 to under 5 minutes through test automation |
-| **~70% faster BOM capture** | About 7 to 2 minutes after an ERP-integrated ordering system I led |
+| **~70% faster BOM capture** | After an ERP-integrated ordering system I led (stakeholder estimate) |
 | **0 false failures** | Production test jig restored, ending a line stoppage |
 
 ## Featured projects
 
 | # | Project | Focus |
 |---|---|---|
-| 1 | [Networked door controller firmware](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-1/) | Embedded C · STM32 · FreeRTOS · LwIP · CAN / DeviceNet · Wiegand |
-| 2 | [Scalable multi-user control and alarm platform](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-2/) | C# / .NET · MySQL · UDP / TCP · multithreading · RBAC |
-| 3 | [Fail-safe remote firmware update (OTA)](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-3/) | Bootloaders · OTA · backward-compatible protocol design |
-| 4 | [Root cause analysis: Ethernet field failure across 300+ units](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-4/) | Failure analysis · component diagnostics · ECN · QA release |
-| 5 | [Digital transformation of production-critical MRP ordering](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-5/) | Dolibarr ERP integration · C# / .NET · MySQL · risk management |
+| 1 | [Real-time firmware for a multi-interface networked controller](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-1/) | Embedded C · STM32 · FreeRTOS · LwIP · CAN / DeviceNet · SWD |
+| 2 | [Scalable multi-user client-server platform](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-2/) | C# / .NET · MySQL · UDP / TCP · multithreading · RBAC |
+| 3 | [Fail-safe over-the-air (OTA) firmware updates](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-3/) | Bootloaders · OTA · backward-compatible protocol design |
+| 4 | [Root cause analysis: fleet-wide Ethernet field failure](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-4/) | Failure analysis · component diagnostics · ECN · QA release |
+| 5 | [Digital transformation of production-critical MRP ordering](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-5/) | Open-source ERP integration · C# / .NET · MySQL · risk management |
+| 6 | Distributed sensor-network monitoring system | Sensor networks · power-line communication · signal processing · system testing |
 
 > These projects are employer work, so source code and design files are not public.
 
 ## Technical skills
 
-- **Embedded firmware:** Embedded C, C++, STM32F4/F7 (ARM Cortex-M), ESP32, nRF52, PIC, low-power design, RTOS / FreeRTOS, LwIP TCP/IP stack, interrupts and DMA, timers and state machines, peripheral drivers (HAL), bootloaders, dual-bank OTA updates, SWD debugging
-- **Communication protocols:** UART, SPI, I2C, I2S, CAN, DeviceNet, RS-485, Wiegand, BLE, Ethernet (RMII / MDIO), Modbus RTU / TCP, TCP/IP, UDP
+- **Embedded firmware:** Embedded C, C++, STM32F4/F7 (ARM Cortex-M), ESP32, nRF52, PIC / dsPIC, low-power design, RTOS / FreeRTOS, LwIP TCP/IP stack, interrupts and DMA, timers and state machines, peripheral drivers (HAL), bootloaders, dual-bank OTA updates, SWD debugging
+- **Communication protocols:** UART, SPI, I2C, I2S, CAN, DeviceNet, RS-485, power-line communication, BLE, Ethernet (RMII / MDIO), Modbus RTU / TCP, TCP/IP, UDP
 - **Hardware & PCB design:** Altium Designer, KiCad, OrCAD, Eagle, schematic capture, PCB layout, Ethernet PHY / switch interfaces, MOSFET outputs, power conversion, ESD / surge protection, I2S / I2C codecs, signal integrity, impedance-controlled routing, differential pairs
-- **Analog, power & simulation:** LTspice / SPICE, op-amp circuits, active and passive filters, sensor signal conditioning, ADC front ends, buck / boost converters, LDO selection, thermal analysis
+- **Analog, power & simulation:** LTspice / SPICE, op-amp circuits, active and passive filters, sensor signal conditioning, sensor networks and signal processing, ADC front ends, buck / boost converters, LDO selection, thermal analysis
 - **EMC & manufacturing (DFM):** Design for EMC, EMI pre-compliance testing, grounding and shielding, CE / IEC standards, design for manufacture, IPC-A-610, Gerbers and panelisation, fab and assembly house liaison
 - **Software & systems:** C# / .NET (WinForms, WPF), multithreading, MySQL, client-server architecture, role-based access control, PDF reporting, Android, Python, Linux, embedded Linux (Yocto / Buildroot), Git, CI/CD (GitHub Actions / Jenkins)
 - **Test, QA & bench:** Design for test, automated production test, hardware validation, root cause analysis, failure analysis, component-level diagnostics, oscilloscope, SMD hot-air rework, logic and protocol analysers, function generator, bench supply, Wireshark, ST-LINK, Python test automation, 8D reports

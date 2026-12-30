@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tinashe Chingwaru | Embedded Systems &amp; Electronic Engineer: Firmware, PCB Design, C#/.NET</title>
 <meta name="description" content="Embedded systems and electronic engineer in Cape Town. Full product lifecycle: PCB design (Altium), embedded C firmware on STM32/ARM Cortex-M with FreeRTOS, TCP/IP and CAN networking, C#/.NET software, design for test and production QA.">
-<meta name="keywords" content="Embedded Systems Engineer, Firmware Engineer, Electronic Engineer, Embedded C, STM32, ARM Cortex-M, RTOS, FreeRTOS, LwIP, TCP/IP, CAN bus, DeviceNet, UART, SPI, I2C, I2S, RS-485, Wiegand, BLE, Ethernet, IoT, Embedded Security, IoT Security, Cybersecurity, SIEM, Incident Response, NIST CSF, OTA firmware update, Bootloader, PCB Design, Altium Designer, Schematic Capture, C#, .NET, Root Cause Analysis, Design for Test, LTspice, SPICE Simulation, Analog Design, Power Electronics, EMC, EMI, Signal Integrity, DFM, IPC-A-610, KiCad, OrCAD, Python, C++, Embedded Linux, Yocto, Buildroot, CI/CD, Low-Power Design, ESP32, nRF52, PIC, Modbus, IEC 61508, Functional Safety, ISO 9001, 8D, Agile, Scrum, Production Test, ECSA, Cape Town">
+<meta name="keywords" content="Embedded Systems Engineer, Firmware Engineer, Electronic Engineer, Embedded C, STM32, ARM Cortex-M, RTOS, FreeRTOS, LwIP, TCP/IP, CAN bus, DeviceNet, UART, SPI, I2C, I2S, RS-485, Power-line communication, BLE, Ethernet, IoT, Sensor networks, Signal processing, Embedded Security, IoT Security, Cybersecurity, SIEM, Incident Response, NIST CSF, OTA firmware update, Bootloader, PCB Design, Altium Designer, Schematic Capture, C#, .NET, Root Cause Analysis, Design for Test, LTspice, SPICE Simulation, Analog Design, Power Electronics, EMC, EMI, Signal Integrity, DFM, IPC-A-610, KiCad, OrCAD, Python, C++, Embedded Linux, Yocto, Buildroot, CI/CD, Low-Power Design, ESP32, nRF52, PIC, dsPIC, Modbus, IEC 61508, Functional Safety, ISO 9001, 8D, Agile, Scrum, Production Test, ECSA, Cape Town">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -155,7 +155,7 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
   <div>
    <p class="loc"><svg class="i" style="margin-top:4px"><use href="#pin"/></svg>Tinashe Chingwaru · Embedded Systems &amp; Electronic Engineer · Cape Town, South Africa</p>
    <h1>Full-stack hardware engineer: from the PCB to the software that runs it.</h1>
-   <p class="lead">I own connected embedded products across the <strong>full product lifecycle</strong>: PCB design in Altium, <strong>real-time embedded C firmware</strong> on ARM Cortex-M with FreeRTOS, TCP/IP and CAN networking, C#/.NET client-server software, and <strong>design for test</strong> through to production QA sign-off. Mission-critical access control, intercom and security systems.</p>
+   <p class="lead">I take networked embedded products through the <strong>full product lifecycle</strong>: schematic capture and PCB layout in Altium, <strong>real-time embedded C firmware</strong> on ARM Cortex-M with FreeRTOS, TCP/IP and fieldbus networking, C#/.NET client-server software, and <strong>design for test</strong> through production QA. My work centres on security and industrial systems where reliability in the field matters.</p>
    <div class="ctas">
     <a class="btn dark" href="#projects">See the projects <svg class="i"><use href="#arrow"/></svg></a>
     <a class="btn" href="https://www.linkedin.com/in/tinashe-chingwaru-0801351aa" target="_blank" rel="noopener"><svg class="i"><use href="#in"/></svg>LinkedIn</a>
@@ -182,25 +182,25 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
   <div class="wrap">
    <p class="eyebrow rv">Featured work</p>
    <h2 class="rv">Hardware-software co-design across the whole system stack</h2>
-   <p class="sub rv">Connected security hardware depends on reliable real-time firmware, scalable control software, and robust production test. I deliver across all three, with end-to-end ownership from requirements to field deployment.</p>
+   <p class="sub rv">Connected embedded products depend on reliable real-time firmware, scalable control software, and robust production test. I deliver across all three, with end-to-end ownership from requirements to field deployment.</p>
    <ol class="feat">
     <li class="card rv">
      <span class="num">1</span>
      <p class="tag">Real-time embedded firmware · RTOS</p>
-     <h3>Networked door controller firmware</h3>
-     <p>Sole firmware owner for a mission-critical, multi-master access controller, commanded in real time by an industrial fieldbus, PC software, card readers and a mobile app.</p>
+     <h3>Real-time firmware for a multi-interface networked controller</h3>
+     <p>Sole firmware owner for a safety-critical networked controller that arbitrates real-time commands from a fieldbus, PC software, peripheral inputs and a mobile app.</p>
      <ul>
       <li>Shipped a new product variant as a firmware-only feature, with zero hardware respin</li>
-      <li>Built a hardware-in-the-loop (HIL) release gate replicating the customer's fieldbus</li>
-      <li>Root-caused chronic field faults, including a concurrency race condition</li>
+      <li>Built a hardware-in-the-loop (HIL) release gate</li>
+      <li>Root-caused long-standing intermittent field faults, including an RTOS concurrency race condition</li>
      </ul>
-     <div class="tags"><span>C</span><span>STM32</span><span>FreeRTOS</span><span>LwIP</span><span>DeviceNet</span><span>Wiegand</span></div><a class="cs" href="projects/project-1/">Case study <svg class="i"><use href="#arrow"/></svg></a>
+     <div class="tags"><span>C</span><span>STM32</span><span>FreeRTOS</span><span>LwIP</span><span>CAN / DeviceNet</span><span>SWD</span></div><a class="cs" href="projects/project-1/">Case study <svg class="i"><use href="#arrow"/></svg></a>
     </li>
     <li class="card rv">
      <span class="num">2</span>
      <p class="tag">Client-server architecture · C# / .NET</p>
-     <h3>Scalable multi-user control and alarm platform</h3>
-     <p>Re-architected a single-user utility into a scalable client-server platform for control rooms, with a resilient, rate-limited event pipeline into a third-party alarm platform.</p>
+     <h3>Scalable multi-user client-server platform</h3>
+     <p>Re-architected a single-user Windows utility into a multi-user C#/.NET client-server platform for operations teams managing a fleet of networked devices, with a rate-limited event pipeline to an external monitoring platform.</p>
      <ul>
       <li>One codebase, three deployment roles: server, operator client, field tool</li>
       <li>High availability: graceful degradation when the database is offline</li>
@@ -211,10 +211,10 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
     <li class="card rv">
      <span class="num">3</span>
      <p class="tag">OTA updates · Bootloaders · Fail-safe design</p>
-     <h3>Fail-safe remote firmware update (OTA)</h3>
-     <p>Delivered fail-safe, over-the-network firmware updates and remote configuration for a heterogeneous fleet of deployed embedded devices.</p>
+     <h3>Fail-safe over-the-air (OTA) firmware updates</h3>
+     <p>Delivered remote firmware updates and configuration for a mixed fleet of embedded devices.</p>
      <ul>
-      <li>Multiple hardware variants across two processor families</li>
+      <li>Multiple hardware variants across multiple processor families</li>
       <li>Fault-injection tested: zero bricked units after power and network cuts mid-update</li>
       <li>Protocol extended with full backward compatibility for the installed base</li>
      </ul>
@@ -222,9 +222,9 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
     </li>
    </ol>
    <ol class="flow">
-    <li class="rv"><span class="num">1</span>Edge decision: the controller's real-time firmware authenticates the credential and actuates the lock.</li>
+    <li class="rv"><span class="num">1</span>Edge input handling and actuator control: the controller's real-time firmware processes inputs and drives outputs.</li>
     <li class="rv"><span class="num">2</span>Telemetry streams over UDP to the client-server platform for live, multi-operator monitoring.</li>
-    <li class="rv"><span class="num">3</span>Critical events are forwarded, rate-limited, to the third-party alarm monitoring platform.</li>
+    <li class="rv"><span class="num">3</span>Critical events are forwarded, rate-limited, to external monitoring platforms.</li>
     <li class="rv"><span class="num">4</span>Fail-safe OTA updates close the loop, keeping the deployed fleet current over the same network.</li>
    </ol>
   </div>
@@ -233,20 +233,26 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
  <section id="work">
   <div class="wrap">
    <p class="eyebrow rv">More work</p>
-   <h2 class="rv">Hardware quality and manufacturing systems</h2>
-   <p class="sub rv">Beyond firmware and software: production test, failure analysis and the systems that keep a factory running. Source code and design files belong to my employer.</p>
+   <h2 class="rv">Hardware, quality and manufacturing systems</h2>
+   <p class="sub rv">Beyond firmware and software: system design, production test, failure analysis and the systems that keep a factory running. Source code and design files belong to my employer.</p>
    <ul class="more">
     <li class="row rv">
      <span class="ico"><svg><use href="#net"/></svg></span>
-     <div><h3>Root cause analysis: Ethernet field failure across 300+ units</h3>
+     <div><h3>Root cause analysis: fleet-wide Ethernet field failure</h3>
      <p class="meta">Failure analysis · Component quality · Engineering change (ECN) · QA release</p>
-     <p>Led a cross-functional failure investigation that traced a 300+ unit field failure to a component-level root cause. Drove the engineering change into the BOM and schematic, restored the production test fixture, and took ownership of test, RMA repair and final QA sign-off for two product lines.</p><a class="cs" href="projects/project-4/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
+     <p>Led a cross-functional investigation into a batch failure across deployed networked controllers. Traced it to a component-level root cause with oscilloscope measurements and hot-air rework trials, drove the engineering change (ECN) through BOM and schematic, and restored the production test fixture to zero false failures. Took ownership of fault-finding, RMA repair, production test and final QA sign-off for multiple product lines.</p><a class="cs" href="projects/project-4/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
     </li>
     <li class="row rv">
      <span class="ico"><svg><use href="#db"/></svg></span>
      <div><h3>Digital transformation of production-critical MRP ordering</h3>
      <p class="meta">Project management · ERP integration · Risk management · Stakeholder management</p>
-     <p>Owned the replacement of a single-point-of-failure spreadsheet behind all PCBA procurement with two multi-user, ERP-integrated applications. De-risked delivery with parallel-run acceptance criteria, a risk register and a phased cutover. Legacy process decommissioned, with about 70% faster BOM capture.</p><a class="cs" href="projects/project-5/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
+     <p>Replaced a single-person spreadsheet behind PCBA component procurement with two multi-user applications integrated with an open-source ERP, removing a key-person dependency. De-risked the move with a parallel run, risk register and phased cutover. BOM capture became about 70% faster (stakeholder estimate).</p><a class="cs" href="projects/project-5/">Case study <svg class="i"><use href="#arrow"/></svg></a></div>
+    </li>
+    <li class="row rv">
+     <span class="ico"><svg><use href="#chip"/></svg></span>
+     <div><h3>Distributed sensor-network monitoring system</h3>
+     <p class="meta">Sensor networks · Power-line communication · Signal processing · System testing</p>
+     <p>Designed and developed a distributed sensor-network monitoring system across hardware, firmware and detection software. Built networked field nodes that report to a central controller over power-line communication, and signal-processing software that separates real events from environmental noise to keep false alarms low. Validated the system through structured bench and field testing.</p></div>
     </li>
    </ul>
   </div>
@@ -258,7 +264,7 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
     <p class="eyebrow rv">Background</p>
     <h2 class="rv">What I do day to day</h2>
     <ol class="tl" style="margin-top:32px">
-     <li class="rv"><p class="when">Now</p><h3>Electronic Engineer: Embedded Systems, access control &amp; security</h3>
+     <li class="rv"><p class="when">Now</p><h3>Electronic Engineer: Embedded Systems</h3>
       <p>End-to-end ownership of embedded product development: real-time firmware (embedded C, STM32, FreeRTOS), hardware fault diagnosis, network protocol debugging (UDP/TCP, Ethernet, CAN), C#/.NET client-server and manufacturing systems, automated production test, and on-site commissioning. Cross-functional work with production, procurement and customers.</p></li>
      <li class="rv"><p class="when">2021</p><h3>Candidate Engineer, ECSA</h3>
       <p>Registered with the Engineering Council of South Africa; working towards Professional Engineer.</p></li>
@@ -269,7 +275,7 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
    <div>
     <p class="eyebrow rv">Certifications</p>
     <h3 class="rv" style="margin-bottom:12px;font-size:22px">Cybersecurity for embedded and connected systems</h3>
-    <p class="rv" style="color:var(--muted);font-size:15.5px;margin-bottom:20px">Connected access-control hardware is a security product. I pair embedded engineering with security fundamentals: network and packet analysis, SIEM and log analysis, incident response and least-privilege design.</p>
+    <p class="rv" style="color:var(--muted);font-size:15.5px;margin-bottom:20px">Connected embedded hardware is a security product. I pair embedded engineering with security fundamentals: network and packet analysis, SIEM and log analysis, incident response and least-privilege design.</p>
     <ul class="certs">
      <li class="rv"><a class="cert" href="https://app.letsdefend.io/certificate/show/6c3ce4e1-76dd-49f5-acb4-a8f406735728" target="_blank" rel="noopener"><span>SOC Analyst Learning Path<small>LetsDefend · 2026 · SIEM, incident response, phishing analysis</small></span><span class="vf">Verify ↗</span></a></li>
      <li class="rv"><a class="cert" href="https://www.coursera.org/account/accomplishments/specialization/LNMT3Y32QI1O" target="_blank" rel="noopener"><span>Google Cybersecurity Professional Certificate<small>Google via Coursera · NIST CSF, network security, Linux, SQL, Python</small></span><span class="vf">Verify ↗</span></a></li>
@@ -285,14 +291,14 @@ footer{padding:0 0 48px;color:var(--soft);font-size:14px}
    <h2 class="rv" style="margin-bottom:24px">Technical skills</h2>
    <p class="sub rv" style="margin-bottom:40px">Embedded systems · Firmware development · PCB design · Analog &amp; power electronics · EMC · DFM · Hardware-software integration · IoT and connected devices · Design for test (DFT) · Root cause analysis · Product lifecycle management</p>
    <div class="skills">
-    <div class="sk rv"><h3>Embedded firmware</h3><ul><li>Embedded C</li><li>C++</li><li>STM32F4/F7 (ARM Cortex-M)</li><li>ESP32</li><li>nRF52</li><li>PIC</li><li>Low-power design</li><li>RTOS</li><li>FreeRTOS</li><li>LwIP TCP/IP stack</li><li>Interrupts &amp; DMA</li><li>Timers &amp; state machines</li><li>Peripheral drivers (HAL)</li><li>Bootloaders</li><li>Dual-bank OTA updates</li><li>SWD debugging</li></ul></div>
-    <div class="sk rv"><h3>Communication protocols</h3><ul><li>UART</li><li>SPI</li><li>I2C</li><li>I2S</li><li>CAN</li><li>DeviceNet</li><li>RS-485</li><li>Wiegand</li><li>BLE</li><li>Ethernet (RMII / MDIO)</li><li>Modbus RTU / TCP</li><li>TCP/IP</li><li>UDP</li></ul></div>
+    <div class="sk rv"><h3>Embedded firmware</h3><ul><li>Embedded C</li><li>C++</li><li>STM32F4/F7 (ARM Cortex-M)</li><li>ESP32</li><li>nRF52</li><li>PIC / dsPIC</li><li>Low-power design</li><li>RTOS</li><li>FreeRTOS</li><li>LwIP TCP/IP stack</li><li>Interrupts &amp; DMA</li><li>Timers &amp; state machines</li><li>Peripheral drivers (HAL)</li><li>Bootloaders</li><li>Dual-bank OTA updates</li><li>SWD debugging</li></ul></div>
+    <div class="sk rv"><h3>Communication protocols</h3><ul><li>UART</li><li>SPI</li><li>I2C</li><li>I2S</li><li>CAN</li><li>DeviceNet</li><li>RS-485</li><li>Power-line communication</li><li>BLE</li><li>Ethernet (RMII / MDIO)</li><li>Modbus RTU / TCP</li><li>TCP/IP</li><li>UDP</li></ul></div>
     <div class="sk rv"><h3>Hardware &amp; PCB design</h3><ul><li>Altium Designer</li><li>KiCad</li><li>OrCAD</li><li>Eagle</li><li>Schematic capture</li><li>PCB layout</li><li>Mixed-signal design</li><li>Ethernet PHY / switch</li><li>MOSFET outputs</li><li>Power conversion</li><li>ESD / surge protection</li><li>I2S / I2C codecs</li><li>Signal integrity</li><li>Impedance-controlled routing</li><li>Differential pairs</li></ul></div>
-    <div class="sk rv"><h3>Analog, power &amp; simulation</h3><ul><li>LTspice / SPICE simulation</li><li>Op-amp circuits</li><li>Active &amp; passive filters</li><li>Sensor signal conditioning</li><li>ADC front-end design</li><li>Buck / boost converters</li><li>LDO selection</li><li>Thermal analysis</li></ul></div>
+    <div class="sk rv"><h3>Analog, power &amp; simulation</h3><ul><li>LTspice / SPICE simulation</li><li>Op-amp circuits</li><li>Active &amp; passive filters</li><li>Sensor signal conditioning</li><li>Sensor networks &amp; signal processing</li><li>ADC front-end design</li><li>Buck / boost converters</li><li>LDO selection</li><li>Thermal analysis</li></ul></div>
     <div class="sk rv"><h3>EMC &amp; manufacturing (DFM)</h3><ul><li>Design for EMC</li><li>EMI pre-compliance testing</li><li>Grounding &amp; shielding</li><li>CE / IEC standards</li><li>Design for manufacture</li><li>IPC-A-610</li><li>Gerbers &amp; panelisation</li><li>Fab &amp; assembly house liaison</li></ul></div>
     <div class="sk rv"><h3>Software &amp; systems</h3><ul><li>C# / .NET</li><li>WinForms, WPF</li><li>Multithreading</li><li>MySQL</li><li>Client-server</li><li>RBAC</li><li>PDF reporting</li><li>Android</li><li>Python</li><li>Linux</li><li>Embedded Linux (Yocto / Buildroot)</li><li>Git</li><li>CI/CD (GitHub Actions / Jenkins)</li></ul></div>
     <div class="sk rv"><h3>Test, QA &amp; bench</h3><ul><li>Design for test (DFT)</li><li>Automated test equipment</li><li>Hardware validation</li><li>Test jig repair</li><li>Root cause analysis</li><li>Failure analysis</li><li>Component-level diagnostics</li><li>Oscilloscope</li><li>SMD hot-air rework</li><li>Logic analyser</li><li>Protocol analyser</li><li>Function generator</li><li>Bench power supply</li><li>Wireshark</li><li>ST-LINK / SWD</li><li>Python test automation</li><li>8D reports</li></ul></div>
-    <div class="sk rv"><h3>Manufacturing &amp; NPI</h3><ul><li>MRP / ERP</li><li>BOM management</li><li>Engineering change control</li><li>Component obsolescence</li><li>Excel VBA</li><li>Dolibarr ERP</li></ul></div>
+    <div class="sk rv"><h3>Manufacturing &amp; NPI</h3><ul><li>MRP / ERP</li><li>BOM management</li><li>Engineering change control</li><li>Component obsolescence</li><li>Excel VBA</li><li>Open-source ERP integration</li></ul></div>
     <div class="sk rv"><h3>Project management</h3><ul><li>Requirements engineering</li><li>Stakeholder management</li><li>Risk registers</li><li>Acceptance testing</li><li>Cutover planning</li><li>Staged delivery</li><li>Agile / Scrum</li><li>Jira</li><li>Technical specs &amp; test plans</li><li>User manuals</li><li>Mentoring &amp; training</li><li>Customer-facing commissioning</li></ul></div>
     <div class="sk rv"><h3>Industrial &amp; standards</h3><ul><li>Modbus RTU / TCP</li><li>RS-485</li><li>PLC integration</li><li>Fieldbus (CAN / DeviceNet)</li><li>IEC 61508 functional safety</li><li>ISO 9001 quality systems</li><li>8D problem solving</li></ul></div>
     <div class="sk rv"><h3>Cybersecurity</h3><ul><li>Network security fundamentals</li><li>OSI &amp; TCP/IP model</li><li>Packet analysis (Wireshark)</li><li>SIEM &amp; log analysis</li><li>Incident response</li><li>Threat analysis</li><li>Phishing analysis</li><li>NIST CSF</li><li>Cryptography basics</li><li>Linux command line</li><li>SQL</li><li>Python basics</li></ul></div>
