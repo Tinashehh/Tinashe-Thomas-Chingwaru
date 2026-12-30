@@ -38,7 +38,7 @@ Electronic engineer working across the **full product lifecycle** of networked e
 |---|---|---|
 | 1 | [Real-time firmware for a multi-interface networked controller](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-1/) | Embedded C · STM32 · FreeRTOS · LwIP · CAN / DeviceNet · SWD |
 | 2 | [Scalable multi-user client-server platform](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-2/) | C# / .NET · MySQL · UDP / TCP · multithreading · RBAC |
-| 3 | [Fail-safe over-the-air (OTA) firmware updates](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-3/) | Bootloaders · OTA · backward-compatible protocol design |
+| 3 | [Fail-safe remote firmware updates over Ethernet](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-3/) | Bootloaders · network firmware updates · backward-compatible protocol design |
 | 4 | [Root cause analysis: fleet-wide Ethernet field failure](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-4/) | Failure analysis · component diagnostics · ECN · QA release |
 | 5 | [Digital transformation of production-critical MRP ordering](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-5/) | Open-source ERP integration · C# / .NET · MySQL · risk management |
 | 6 | [Distributed sensor-network monitoring system](https://tinashehh.github.io/Tinashe-Thomas-Chingwaru/projects/project-6/) | Sensor networks · power-line communication · signal processing · system testing |
@@ -47,7 +47,7 @@ Electronic engineer working across the **full product lifecycle** of networked e
 
 ## Technical skills
 
-- **Embedded firmware:** Embedded C, C++, STM32F4/F7 (ARM Cortex-M), ESP32, nRF52, PIC / dsPIC, low-power design, RTOS / FreeRTOS, LwIP TCP/IP stack, interrupts and DMA, timers and state machines, peripheral drivers (HAL), bootloaders, dual-bank OTA updates, SWD debugging
+- **Embedded firmware:** Embedded C, C++, STM32F4/F7 (ARM Cortex-M), ESP32, nRF52, PIC / dsPIC, low-power design, RTOS / FreeRTOS, LwIP TCP/IP stack, interrupts and DMA, timers and state machines, peripheral drivers (HAL), bootloader-based firmware updates, SWD debugging
 - **Communication protocols:** UART, SPI, I2C, I2S, CAN, DeviceNet, RS-485, power-line communication, BLE, Ethernet (RMII / MDIO), Modbus RTU / TCP, TCP/IP, UDP
 - **Hardware & PCB design:** Altium Designer, KiCad, OrCAD, Eagle, schematic capture, PCB layout, Ethernet PHY / switch interfaces, MOSFET outputs, power conversion, ESD / surge protection, I2S / I2C codecs, signal integrity, impedance-controlled routing, differential pairs
 - **Analog, power & simulation:** LTspice / SPICE, op-amp circuits, active and passive filters, sensor signal conditioning, sensor networks and signal processing, ADC front ends, buck / boost converters, LDO selection, thermal analysis
