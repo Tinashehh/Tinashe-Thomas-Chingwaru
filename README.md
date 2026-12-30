@@ -72,7 +72,7 @@ A static site: hand-written HTML and CSS with a little vanilla JavaScript, no fr
 
 ```
 index.html              Home page
-projects/project-1..6/  Project case studies
+projects/project-1..6/  Project details pages
 ```
 
 ---
